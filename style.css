@@ -562,3 +562,68 @@ input:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+/* FIX BUYING GUIDES AND PC BUILDS LAYOUT */
+
+#guides .product-grid,
+#pc-builds .product-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#guides .product-card,
+#pc-builds .product-card {
+  min-width: 0;
+  width: 100%;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+#guides .product-card img,
+#pc-builds .product-card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+#guides .product-card h3,
+#pc-builds .product-card h3 {
+  margin: 20px;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+#guides .product-card p,
+#pc-builds .product-card p {
+  margin: 0 20px 18px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+#guides .product-card a,
+#pc-builds .product-card a {
+  display: inline-block;
+  margin: 0 20px 20px;
+  color: var(--lime);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #guides .product-grid,
+  #pc-builds .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#pc-builds {
+  padding-top: 40px;
+}
+#guides {
+  padding-bottom: 30px;
+}
+
+#pc-builds {
+  padding-top: 30px;
+}

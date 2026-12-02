@@ -1,0 +1,141 @@
+
+/* GadgetHunt additional buying guide pages */
+
+.guide-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 8%;
+}
+
+.guide-hero {
+  padding: 55px 0 35px;
+  border-bottom: 1px solid var(--border);
+}
+
+.guide-hero .eyebrow {
+  margin-bottom: 16px;
+}
+
+.guide-hero h1 {
+  font: 700 clamp(38px, 6vw, 68px) 'Space Grotesk', sans-serif;
+  letter-spacing: -2px;
+  line-height: 1.05;
+}
+
+.guide-hero h1 span {
+  color: var(--lime);
+}
+
+.guide-hero p {
+  max-width: 760px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.guide-meta {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+.guide-section {
+  padding: 34px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.guide-section h2 {
+  font: 600 27px 'Space Grotesk', sans-serif;
+  margin-bottom: 16px;
+}
+
+.guide-section h3 {
+  font: 600 19px 'Space Grotesk', sans-serif;
+  margin: 20px 0 8px;
+}
+
+.guide-section p,
+.guide-section li {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.guide-section ul,
+.guide-section ol {
+  padding-left: 22px;
+  margin: 12px 0;
+}
+
+.guide-table-wrap {
+  overflow-x: auto;
+  margin: 18px 0;
+}
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 580px;
+}
+
+.guide-table th,
+.guide-table td {
+  text-align: left;
+  padding: 13px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.guide-table th {
+  color: var(--lime);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.guide-table td {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.guide-callout {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--lime);
+  padding: 18px;
+  border-radius: 6px;
+  margin: 18px 0;
+}
+
+.guide-callout strong {
+  color: var(--white);
+}
+
+.guide-links a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.guide-back {
+  display: inline-block;
+  margin: 24px 0 0;
+  color: var(--lime);
+  font-weight: 700;
+}
+
+.guide-disclaimer {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+  .guide-page {
+    padding: 45px 6%;
+  }
+
+  .guide-hero {
+    padding-top: 30px;
+  }
+}
