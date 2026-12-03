@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gadgethunt-xi.vercel.app/sitemap.xml
